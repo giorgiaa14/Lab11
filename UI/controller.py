@@ -36,6 +36,7 @@ class Controller:
         if nodes is not None:
             for n in nodes:
                 # n è un oggetto Stazione
+                # non ho stazione come oggetto -> la creo
                 grado = self._model.get_num_neighbors(n)
                 self._view.lista_visualizzazione.controls.append(ft.Text(f"{n} -- {grado} vicini."))
 
